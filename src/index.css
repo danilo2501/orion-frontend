@@ -1,0 +1,88 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    background-color: #0a0a0a;
+    color: #ffffff;
+    font-family: 'Segoe UI', sans-serif;
+    min-height: 100vh;
+  }
+
+  input, select, textarea {
+    width: 100%;
+    background: #0a0a0a;
+    border: 1px solid rgba(201, 168, 76, 0.2);
+    color: #ffffff;
+    padding: 10px 14px;
+    font-size: 14px;
+    border-radius: 2px;
+    outline: none;
+    font-family: inherit;
+  }
+
+  input:focus, select:focus, textarea:focus {
+    border-color: #C9A84C;
+  }
+
+  input::placeholder, textarea::placeholder {
+    color: #555;
+  }
+
+  input[type="date"] {
+    color-scheme: dark;
+    cursor: pointer;
+  }
+
+  input[type="date"]::-webkit-calendar-picker-indicator {
+    cursor: pointer;
+    filter: invert(73%) sepia(42%) saturate(542%) hue-rotate(5deg) brightness(90%) contrast(88%);
+    opacity: 0.9;
+  }
+
+  a {
+    text-decoration: none;
+    color: inherit;
+  }
+}
+
+@layer components {
+  .btn-gold {
+    @apply bg-gold text-dark font-bold py-3 px-7 text-xs tracking-widest uppercase rounded-sm transition-all duration-200 hover:bg-gold-light cursor-pointer border-none;
+  }
+
+  .btn-outline {
+    @apply bg-transparent border border-gold text-gold font-bold py-3 px-7 text-xs tracking-widest uppercase rounded-sm transition-all duration-200 hover:bg-gold hover:text-dark cursor-pointer;
+  }
+
+  .card-dark {
+    @apply bg-dark-2 border border-gold/10 rounded-sm p-7 transition-all duration-200 hover:border-gold/30;
+  }
+
+  .section-tag {
+    @apply text-gold text-xs tracking-widest uppercase mb-2;
+  }
+
+  .section-title {
+    @apply text-white text-3xl tracking-widest mb-10 font-light;
+  }
+
+  .gold-text {
+    @apply text-gold;
+  }
+
+  .input-group {
+    @apply mb-5;
+  }
+
+  .input-label {
+    @apply block text-gray-500 text-xs tracking-widest uppercase mb-2;
+  }
+}
